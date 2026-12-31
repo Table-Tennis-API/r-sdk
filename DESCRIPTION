@@ -1,0 +1,14 @@
+Package: tabletennisapi
+Title: Table Tennis Results, Points, Draws and Rankings as Data Frames
+Version: 1.0.0
+Author: Table Tennis API [aut]
+Maintainer: Table Tennis API <Table-Tennis-API@users.noreply.github.com>
+Description: Table tennis results with every game score, live scores, point by point, tournament draws, league tables, world rankings, players and head to head from the Table Tennis API, as data frames.
+License: MIT + file LICENSE
+URL: https://tabletennisapi.com, https://github.com/Table-Tennis-API/r-sdk
+BugReports: https://github.com/Table-Tennis-API/r-sdk/issues
+Depends: R (>= 4.0)
+Imports: curl, jsonlite
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8

@@ -1,0 +1,23 @@
+[
+  {"call": "tt_matches_list", "path": "/v1/matches", "required": [], "params": ["date", "from", "to", "league", "season", "round", "discipline", "age_group", "tier", "status", "has_points", "country", "sort", "updated_since", "per_page", "page", "cursor"]},
+  {"call": "tt_matches_get", "path": "/v1/matches/{id}", "required": ["id"], "params": ["id"]},
+  {"call": "tt_matches_points", "path": "/v1/matches/{id}/points", "required": ["id"], "params": ["id"]},
+  {"call": "tt_matches_statistics", "path": "/v1/matches/{id}/statistics", "required": ["id"], "params": ["id", "game"]},
+  {"call": "tt_matches_yesterday", "path": "/v1/results/yesterday", "required": [], "params": ["league", "discipline", "per_page", "page", "cursor"]},
+  {"call": "tt_matches_live", "path": "/v1/live", "required": [], "params": ["league", "discipline"]},
+  {"call": "tt_events_list", "path": "/v1/events", "required": [], "params": ["q", "from", "to", "league", "season", "country", "tier", "per_page", "page", "cursor"]},
+  {"call": "tt_events_get", "path": "/v1/events/{id}", "required": ["id"], "params": ["id"]},
+  {"call": "tt_events_matches", "path": "/v1/events/{id}/matches", "required": ["id"], "params": ["id", "discipline", "age_group", "para_class", "round", "status", "has_points", "updated_since", "per_page", "page", "cursor"]},
+  {"call": "tt_events_draw", "path": "/v1/events/{id}/draw", "required": ["id"], "params": ["id", "discipline", "age_group", "para_class", "player_id"]},
+  {"call": "tt_events_standings", "path": "/v1/events/{id}/standings", "required": ["id"], "params": ["id", "team_id"]},
+  {"call": "tt_players_list", "path": "/v1/players", "required": [], "params": ["q", "country", "per_page", "page", "cursor"]},
+  {"call": "tt_players_get", "path": "/v1/players/{id}", "required": ["id"], "params": ["id"]},
+  {"call": "tt_players_matches", "path": "/v1/players/{id}/matches", "required": ["id"], "params": ["id", "from", "to", "discipline", "opponent_id", "opponent_country", "league", "season", "event_id", "tier", "round", "status", "has_points", "per_page", "page", "cursor"]},
+  {"call": "tt_players_stats", "path": "/v1/players/{id}/stats", "required": ["id"], "params": ["id", "last_n", "opponent_id", "league", "tier", "discipline", "from", "to"]},
+  {"call": "tt_players_rankings", "path": "/v1/players/{id}/rankings", "required": ["id"], "params": ["id", "discipline", "doubles", "list", "from", "to", "per_page", "page", "cursor"]},
+  {"call": "tt_players_head_to_head", "path": "/v1/h2h/{a}/{b}", "required": ["a", "b"], "params": ["a", "b", "per_page", "page", "cursor"]},
+  {"call": "tt_rankings_list", "path": "/v1/rankings", "required": [], "params": ["discipline", "doubles", "list", "week", "date", "para_class", "country"]},
+  {"call": "tt_database_coverage", "path": "/v1/coverage", "required": [], "params": ["league", "season", "event_id", "discipline", "from", "to"]},
+  {"call": "tt_database_changes", "path": "/v1/changes", "required": [], "params": ["since", "type", "event_id", "league", "per_page", "cursor"]},
+  {"call": "tt_account_usage", "path": "/v1/usage", "required": [], "params": []}
+]
